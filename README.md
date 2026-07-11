@@ -22,3 +22,7 @@ Each project folder contains its own `README.md` with setup instructions, tools 
 ## License
 
 This repository is shared for academic and educational purposes.
+=======
+# Computer-Architecture-Projects
+Computer Architecture lab projects: MIPS APU simulation (MARS) and Seven-Segment Display circuit (Logisim)
+
